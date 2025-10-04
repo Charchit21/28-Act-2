@@ -1,0 +1,19 @@
+<html>
+    <head>
+        <title>
+            Error Handling
+        </title>
+    </head>
+    <body>
+        <p id="Error_Message"></p>
+        <script>
+            try {
+                addalert("Hello World ");
+            }
+            catch(err) {
+                document.getElementById("Error_Message").innerHTML = err.message ;
+            }
+            
+        </script>
+    </body>
+</html>
